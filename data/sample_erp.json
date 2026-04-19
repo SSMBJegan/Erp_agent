@@ -1,0 +1,22 @@
+{
+  "students": {
+    "student_1": {
+      "name": "Jegan",
+      "attendance": [
+        { "date": "2026-04-01", "present": true },
+        { "date": "2026-04-02", "present": false },
+        { "date": "2026-04-03", "present": true },
+        { "date": "2026-04-04", "present": true },
+        { "date": "2026-04-05", "present": false }
+      ],
+      "marks": {
+        "Math": 45,
+        "Physics": 70,
+        "English": 60,
+        "CS": 80
+      },
+      "leave_requests": [],
+      "feedback": []
+    }
+  }
+}
